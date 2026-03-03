@@ -1,0 +1,26 @@
+[common]
+token = ctfd123456
+server_addr = frps
+server_port = 7000
+admin_addr = 0.0.0.0
+admin_port = 7400
+dial_timeout = 30s
+login_fail_exit = false
+transport = tcp
+subdomain_host = node.vaala.ink
+vhost_https_port = 0
+allow_ports = 9123-9129
+[whale-challenge-2]
+type = tcp
+local_ip = 172.17.0.1
+local_port = 32769
+remote_port = 9125  
+
+
+
+[whale-1-7d96dc0e-fed2-424b-9150-fad3af77d83b]
+type = http
+local_ip = 172.17.0.1
+local_port = 32772
+subdomain = 7d96dc0e-fed2-424b-9150-fad3af77d83b
+
